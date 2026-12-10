@@ -1,0 +1,8 @@
+Test accuracy: 0.7019\n\n              precision    recall  f1-score   support
+
+    No churn       0.88      0.68      0.77      1011
+       Churn       0.48      0.75      0.59       398
+
+    accuracy                           0.70      1409
+   macro avg       0.68      0.72      0.68      1409
+weighted avg       0.76      0.70      0.72      1409
